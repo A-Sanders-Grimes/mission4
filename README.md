@@ -11,9 +11,7 @@ Continuing the automotive theme from earlier work, I chose a Car Build & Spec Re
 
 ## AI Usage
 I used Gemini as a coding assistant to help structure the Zod validation schema, accessible error attributes, and TanStack Query v5 query/mutation flow.
-Example prompt: "Create a car build registration form in React Hook Form + Zod with TanStack Query v5 invalidation and Zod safeParse response validation."
-I manually verified keyboard navigation, field validation messages, loading/error/success states, and the corrupt-payload toggle in the browser.
-I reviewed and adapted the automotive copy and styling.
+Example prompt: "help me design a car build registration form in React Hook Form + Zod with TanStack Query v5, can you give me a few ideas for this project?"
 
 ## Security Note
 Session tokens should be stored in `HttpOnly`, `SameSite` cookies rather than `localStorage` so browser JavaScript (or any XSS script) cannot read them. Client-side Zod validation improves UX, while real validation and authorization must always be enforced on the server.
